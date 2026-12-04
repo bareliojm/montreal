@@ -1,0 +1,230 @@
+.pagina-registro {
+    --montreal-fondo: #e5eee5;
+    --montreal-tarjeta: #f0f5e9;
+    --montreal-crema: #f8faf4;
+    --montreal-verde: #236b49;
+    --montreal-oscuro: #173b32;
+    --montreal-borde: #cbdccb;
+    --montreal-texto: #294538;
+    --montreal-secundario: #60796a;
+    --montreal-rojo: #d9273e;
+
+    min-height: 100vh;
+    background: var(--montreal-fondo) !important;
+    color: var(--montreal-texto) !important;
+}
+
+.pagina-registro > header,
+.pagina-registro > footer {
+    background: var(--montreal-oscuro) !important;
+    color: var(--montreal-crema) !important;
+}
+
+.pagina-registro > header {
+    border-bottom: 3px solid var(--montreal-verde) !important;
+    box-shadow: 0 3px 15px rgba(23, 59, 50, 0.18) !important;
+}
+
+.pagina-registro > header img {
+    border: 2px solid #d9ead7;
+    box-shadow: 0 5px 18px rgba(23, 59, 50, 0.2) !important;
+}
+
+.pagina-registro > header h1 {
+    color: var(--montreal-crema);
+}
+
+.pagina-registro > header p,
+.pagina-registro > footer p:nth-of-type(2) {
+    color: #d3e2d5 !important;
+}
+
+.pagina-registro > header button {
+    color: var(--montreal-crema) !important;
+    background: transparent !important;
+    border-color: #709783 !important;
+}
+
+.pagina-registro > header button:hover {
+    background: var(--montreal-verde) !important;
+}
+
+.pagina-registro .registro-tarjeta {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: hidden;
+    background: var(--montreal-crema) !important;
+    border: 1px solid var(--montreal-borde) !important;
+    border-radius: 24px;
+    box-shadow: 0 16px 40px rgba(23, 59, 50, 0.14) !important;
+}
+
+.registro-marca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.25rem;
+    background:
+        radial-gradient(ellipse at 5% 90%, #acd57d55, transparent 60%),
+        linear-gradient(150deg, #163f33, #287753 75%, #36855b);
+    color: #fff;
+}
+
+.registro-marca img {
+    width: 3.25rem;
+    height: 3.25rem;
+    object-fit: contain;
+    padding: .3rem;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.registro-marca strong {
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    line-height: 1.25;
+}
+
+html[data-pagina-montreal="registro"] #root .pagina-registro main .registro-cabecera {
+    padding: 1rem clamp(1rem, 2.5vw, 1.5rem);
+    background: #f4faf7 !important;
+    border-bottom: 1px solid var(--pagina-borde) !important;
+}
+
+html[data-pagina-montreal="registro"] #root .pagina-registro main .registro-cabecera :is(h2, p) {
+    margin-bottom: .15rem;
+    color: #183c32 !important;
+}
+
+.registro-estado:empty {
+    margin: 0 !important;
+}
+
+.registro-campos {
+    min-width: 0;
+    padding: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+@media (min-width: 768px) {
+    .pagina-registro .registro-tarjeta {
+        grid-template-columns: minmax(180px, 27%) minmax(0, 1fr);
+    }
+
+    .registro-marca {
+        grid-row: span 2;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .registro-marca img {
+        width: 5.75rem;
+        height: 5.75rem;
+        padding: .5rem;
+        border-radius: 18px;
+        box-shadow: 0 0 0 .5rem #ffffff24;
+    }
+}
+
+#root .pagina-registro .registro-seccion {
+    padding-bottom: .45rem;
+    border-bottom: 1px solid var(--pagina-borde);
+    color: var(--pagina-titulo) !important;
+    font-size: 1.125rem !important;
+}
+
+.pagina-registro .registro-tarjeta .btn-lg {
+    border-radius: .65rem !important;
+    font-weight: 700;
+}
+
+.pagina-registro .registro-tarjeta label {
+    color: var(--montreal-texto) !important;
+}
+
+.pagina-registro .registro-tarjeta .input-group-text {
+    min-width: 2.75rem;
+    justify-content: center;
+    background: #e5eee5 !important;
+    border-color: var(--montreal-borde) !important;
+    color: var(--montreal-verde) !important;
+}
+
+.pagina-registro .registro-tarjeta .form-control,
+.pagina-registro .registro-tarjeta .form-select {
+    background: #ffffff !important;
+    color: var(--montreal-texto) !important;
+    border-color: var(--montreal-borde) !important;
+}
+
+.pagina-registro .registro-tarjeta .form-control::placeholder {
+    color: #829187;
+}
+
+.pagina-registro .registro-tarjeta .form-control:focus,
+.pagina-registro .registro-tarjeta .form-select:focus {
+    border-color: var(--montreal-verde) !important;
+    box-shadow: 0 0 0 0.2rem rgba(35, 107, 73, 0.18) !important;
+}
+
+.pagina-registro .registro-tarjeta .form-select option {
+    background: #ffffff;
+    color: var(--montreal-texto);
+}
+
+.pagina-registro .registro-tarjeta .alert {
+    background: #f8faf4 !important;
+    border-color: #e7c4c8 !important;
+    color: var(--montreal-secundario) !important;
+}
+
+.pagina-registro .registro-tarjeta button[type="button"].btn-lg:first-child {
+    background: var(--montreal-verde) !important;
+    color: #ffffff !important;
+    border: 1px solid var(--montreal-verde) !important;
+    box-shadow: 0 6px 16px rgba(35, 107, 73, 0.2) !important;
+}
+
+.pagina-registro .registro-tarjeta button[type="button"].btn-lg:first-child:hover {
+    background: var(--montreal-oscuro) !important;
+    border-color: var(--montreal-oscuro) !important;
+}
+
+.pagina-registro .registro-tarjeta button[type="button"].btn-lg:last-child {
+    background: var(--montreal-tarjeta) !important;
+    color: var(--montreal-texto) !important;
+    border-color: var(--montreal-borde) !important;
+}
+
+.pagina-registro .registro-tarjeta button[type="button"].btn-lg:last-child:hover {
+    background: #dce9d9 !important;
+}
+
+.pagina-registro :is(button, input, select):focus-visible {
+    outline: 3px solid #76a987;
+    outline-offset: 3px;
+}
+
+.pagina-registro > footer {
+    border-top: 3px solid var(--montreal-verde) !important;
+}
+
+.pagina-registro > footer p:nth-of-type(3) {
+    color: #c1d6c5 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pagina-registro *,
+    .pagina-registro *::before,
+    .pagina-registro *::after {
+        transition: none !important;
+    }
+}
+
+.pagina-registro .registro-contenido {
+    width: calc(100% - 1.5rem);
+    max-width: 1084px;
+}
+
+.pagina-registro .registro-columna {
+    max-width: 1060px;
+}

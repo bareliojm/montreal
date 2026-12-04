@@ -1,0 +1,99 @@
+/* La paleta cambia al recargar o navegar, sin temporizadores. */
+:root {
+    --pagina-principal: #187343;
+    --pagina-oscuro: #153f31;
+    --pagina-fondo: #edf4ee;
+    --pagina-suave: #dfeee3;
+    --pagina-borde: #abcbb6;
+    --pagina-titulo: #185036;
+}
+:root[data-pagina-montreal="cursos"],
+:root[data-pagina-montreal="alumno"] {
+    --pagina-principal: #086b91;
+    --pagina-oscuro: #123e59;
+    --pagina-fondo: #edf5fb;
+    --pagina-suave: #dbeef8;
+    --pagina-borde: #a7cadc;
+    --pagina-titulo: #165978;
+}
+:root[data-pagina-montreal="docente"],
+:root[data-pagina-montreal="mision-vision"] {
+    --pagina-principal: #783e91;
+    --pagina-oscuro: #402951;
+    --pagina-fondo: #f5eff9;
+    --pagina-suave: #eadcf2;
+    --pagina-borde: #cbb1d9;
+    --pagina-titulo: #66377b;
+}
+:root[data-pagina-montreal="admin"],
+:root[data-pagina-montreal="login"] {
+    --pagina-principal: #d41428;
+    --pagina-oscuro: #920f20;
+    --pagina-fondo: #fcf0f1;
+    --pagina-suave: #f5dfe2;
+    --pagina-borde: #dfb0b6;
+    --pagina-titulo: #b51023;
+}
+:root[data-pagina-montreal="padre"],
+:root[data-pagina-montreal="conocer-montreal"] {
+    --pagina-principal: #187343;
+    --pagina-oscuro: #153f31;
+    --pagina-fondo: #edf4ee;
+    --pagina-suave: #dfeee3;
+    --pagina-borde: #abcbb6;
+    --pagina-titulo: #185036;
+}
+:root[data-pagina-montreal="registro"] {
+    --pagina-principal: #167667;
+    --pagina-oscuro: #164b43;
+    --pagina-fondo: #edf8f4;
+    --pagina-suave: #d8eee6;
+    --pagina-borde: #a4cebe;
+    --pagina-titulo: #1a6153;
+}
+
+html[data-pagina-montreal] {
+    --marca-verde: var(--pagina-principal);
+    --marca-profundo: var(--pagina-oscuro);
+    --marca-fondo: var(--pagina-fondo);
+    --marca-borde: var(--pagina-borde);
+    --marca-rojo: var(--pagina-titulo);
+    --marca-azul: var(--pagina-principal);
+}
+html[data-pagina-montreal] body { background: var(--pagina-fondo); }
+html[data-pagina-montreal] #root > div > section,
+html[data-pagina-montreal] #root > div > main,
+html[data-pagina-montreal] #root .admin-contenido {
+    background: var(--pagina-fondo) !important;
+    color: #263e34 !important;
+}
+html[data-pagina-montreal] #root :is(.docente-bienvenida, .registro-cabecera, .mision-portada),
+html[data-pagina-montreal] #root .pagina-inicio > section:first-of-type,
+html[data-pagina-montreal] #root .pagina-inicio > section:nth-of-type(5) {
+    background: var(--pagina-oscuro) !important;
+    color: #fff !important;
+}
+html[data-pagina-montreal] #root .docente-bienvenida :is(h1, p, span),
+html[data-pagina-montreal] #root .registro-cabecera :is(h2, p) { color: #fff !important; }
+html[data-pagina-montreal] #root :is(.card, .docente-registros, .docente-menu, .registro-tarjeta) {
+    border-color: var(--pagina-borde) !important;
+}
+html[data-pagina-montreal] #root :is(.table, .docente-tabla) th,
+html[data-pagina-montreal] #root :is(.docente-crud-formulario, .admin-resumen-icono, .docente-seccion-icono, .docente-avatar, .input-group-text, .docente-menu-ayuda) {
+    background: var(--pagina-suave) !important;
+    color: var(--pagina-titulo) !important;
+}
+html[data-pagina-montreal] #root :is(.admin-nav-boton.seleccionado, .docente-menu-item.activo) {
+    background: var(--pagina-suave) !important;
+    color: var(--pagina-titulo) !important;
+}
+html[data-pagina-montreal] #root :is(.form-control, .form-select) { border-color: var(--pagina-borde) !important; }
+html[data-pagina-montreal] #root :is(a, button, input, select, textarea):focus-visible {
+    outline-color: var(--pagina-principal) !important;
+}
+html[data-pagina-montreal] #root .admin-pie {
+    background: var(--pagina-oscuro);
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}

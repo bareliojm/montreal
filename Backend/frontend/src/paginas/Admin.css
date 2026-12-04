@@ -1,0 +1,980 @@
+
+.administracion {
+    --admin-tinta: #25352f;
+    --admin-muted: #687a73;
+    --admin-borde: #e5e8e2;
+    --admin-acento: #176b48;
+    --admin-rojo: #d9273e;
+    --admin-verde-claro: #e8f4ec;
+    --admin-dorado: #e5bd45;
+
+    min-height: 100vh;
+    display: flex;
+    color: var(--admin-tinta);
+    background: #f5f6f2;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 14px;
+}
+
+.administracion .admin-menu {
+    width: 264px;
+    flex-shrink: 0;
+    background: #173b32;
+    color: #edf5ef;
+    height: 100vh;
+    height: 100dvh;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 26px 16px 16px;
+}
+
+.administracion .admin-marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    text-decoration: none;
+    padding: 0 9px 25px;
+}
+
+.administracion .admin-marca img {
+    background: #fff;
+    border-radius: 11px;
+    object-fit: contain;
+    padding: 3px;
+}
+
+.administracion .admin-marca strong {
+    display: block;
+    font-size: 23px;
+    font-weight: 650;
+    letter-spacing: -.6px;
+    line-height: 1.2;
+}
+
+.administracion .admin-marca small {
+    display: block;
+    font-size: 11px;
+    color: #c0d8ca;
+    margin-top: 4px;
+}
+
+.administracion .admin-menu-titulo {
+    padding: 17px 10px 4px;
+    border-top: 1px solid #36574b;
+    font-size: 9px;
+    letter-spacing: 1.4px;
+    color: #d5c477;
+    font-weight: 700;
+}
+
+.administracion .admin-menu nav {
+    overflow-y: auto;
+    flex: 1;
+    min-height: 0;
+    padding-right: 4px;
+    scrollbar-width: thin;
+    scrollbar-color: #648577 transparent;
+}
+
+.administracion .admin-nav-grupo {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .6px;
+    text-transform: uppercase;
+    color: #c3d6cb;
+    margin: 21px 11px 10px;
+}
+
+.administracion .admin-nav-boton {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    width: 100%;
+    text-align: left;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 10px 11px;
+    margin-bottom: 3px;
+    color: #d3e0d8;
+    background: transparent;
+    font-size: 12px;
+    font-weight: 500;
+    transition: background-color .15s, color .15s;
+}
+
+.administracion .admin-nav-boton > svg {
+    flex-shrink: 0;
+    opacity: .9;
+}
+
+.administracion .admin-nav-boton:hover {
+    color: #fff;
+    background: #285447;
+}
+
+.administracion .admin-nav-boton.seleccionado {
+    background: #286749;
+    border-color: #43835d;
+    color: #fff;
+}
+
+.administracion .admin-nav-cantidad {
+    margin-left: auto;
+    font-size: 10px;
+    background: #ffffff14;
+    padding: 2px 7px;
+    border-radius: 5px;
+    font-variant-numeric: tabular-nums;
+}
+
+.administracion .seleccionado .admin-nav-cantidad {
+    background: #ffffff24;
+    color: #fff;
+}
+
+.administracion .admin-menu-pie {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border-top: 1px solid #36574b;
+    margin-top: 20px;
+    padding: 18px 4px 0;
+}
+
+.administracion .admin-avatar {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: #d9273e;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.administracion .admin-menu-pie strong {
+    display: block;
+    font-size: 11px;
+}
+
+.administracion .admin-menu-pie small {
+    display: block;
+    font-size: 10px;
+    color: #c0d8ca;
+    margin-top: 3px;
+}
+
+.administracion .admin-salir {
+    margin-left: auto;
+    background: none;
+    border: 0;
+    color: #c0d8ca;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+.administracion .admin-salir:hover {
+    color: #fff;
+    background: #285447;
+}
+
+.administracion .admin-contenido {
+    flex: 1;
+    min-width: 0;
+    padding: 0 36px 20px;
+    max-width: 2000px;
+}
+
+.administracion .admin-barra-superior {
+    min-height: 69px;
+    border-bottom: 1px solid var(--admin-borde);
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+    color: var(--admin-muted);
+    font-size: 12px;
+}
+
+.administracion .admin-barra-superior strong {
+    color: #354b40;
+    font-weight: 500;
+}
+
+.administracion .admin-barra-superior > span > span {
+    padding: 0 10px;
+    color: #a3afa7;
+}
+
+.administracion .admin-actualizacion {
+    font-size: 11px;
+}
+
+.administracion .admin-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 31px 0 25px;
+}
+
+.administracion .admin-sobretitulo {
+    display: block;
+    color: var(--admin-rojo);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    margin-bottom: 8px;
+}
+
+.administracion h1 {
+    font-size: clamp(26px, 3vw, 34px);
+    letter-spacing: -1px;
+    font-weight: 650;
+    margin: 0 0 8px;
+    color: #203e32;
+}
+
+.administracion .admin-encabezado p {
+    margin: 0;
+    color: var(--admin-muted);
+    font-size: 13px;
+}
+
+.administracion .admin-acciones,
+.administracion .admin-fila-acciones {
+    display: flex;
+    gap: 9px;
+}
+
+.administracion .btn {
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px 15px;
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    transition: background-color .15s, border-color .15s;
+}
+
+.administracion .btn-dark {
+    background: var(--admin-acento);
+    border-color: var(--admin-acento);
+    color: #fff;
+    box-shadow: 0 2px 3px #173b3215;
+}
+
+.administracion .btn-dark:hover {
+    background: #10583a;
+    border-color: #10583a;
+    color: #fff;
+}
+
+.administracion .btn-outline-dark,
+.administracion .btn-outline-secondary {
+    color: #40564a;
+    border-color: #d5dfd7;
+    background: #fff;
+}
+
+.administracion .btn-outline-dark:hover,
+.administracion .btn-outline-secondary:hover {
+    background: #eaf3ec;
+    border-color: #a6c2ad;
+    color: #174b35;
+}
+
+.administracion .btn-outline-danger {
+    color: #c6253c;
+    border-color: #efcbd0;
+    background: #fff;
+}
+
+.administracion .btn-outline-danger:hover {
+    color: #a8192e;
+    background: #fff0f2;
+    border-color: #e2a3ac;
+}
+
+.administracion .btn:disabled,
+.administracion button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.administracion :is(button, a, input, select, textarea):focus-visible {
+    outline: 3px solid #67a981;
+    outline-offset: 3px;
+}
+
+.administracion .admin-resumen {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+    margin-bottom: 27px;
+}
+
+.administracion .admin-resumen > div {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: 14px;
+    row-gap: 9px;
+    border: 1px solid var(--admin-borde);
+    background: #fff;
+    padding: 19px 20px;
+    border-radius: 11px;
+    box-shadow: 0 2px 5px #263b4b08;
+}
+
+.administracion .admin-resumen-icono {
+    display: grid;
+    place-items: center;
+    height: 42px;
+    width: 42px;
+    flex-shrink: 0;
+    background: var(--admin-verde-claro);
+    border: 1px solid #d8eadc;
+    color: #24764b;
+    border-radius: 11px;
+}
+
+.administracion .admin-resumen > div > div > span {
+    font-size: 11px;
+    color: var(--admin-muted);
+    display: block;
+}
+
+.administracion .admin-resumen strong {
+    display: block;
+    font-size: 27px;
+    font-weight: 650;
+    line-height: 1.2;
+    margin-top: 3px;
+    letter-spacing: -.7px;
+    font-variant-numeric: tabular-nums;
+    color: #203e32;
+}
+
+.administracion .admin-resumen small {
+    flex-basis: 100%;
+    color: #78877e;
+    font-size: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #edf2ed;
+}
+
+.administracion .card {
+    border: 1px solid var(--admin-borde);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 8px #263b4b06;
+}
+
+.administracion .admin-formulario {
+    border-top: 3px solid var(--admin-acento);
+}
+
+.administracion .admin-formulario-titulo {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.administracion .admin-formulario-titulo h2 {
+    font-size: 18px;
+    font-weight: 650;
+    margin: 0 0 5px;
+    color: #234333;
+}
+
+.administracion .admin-formulario-titulo p {
+    color: var(--admin-muted);
+    font-size: 12px;
+    margin: 0;
+}
+
+.administracion .form-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #384d41;
+    margin-bottom: 8px;
+}
+
+.administracion .form-control,
+.administracion .form-select {
+    font-size: 13px;
+    color: #293e34;
+    border: 1px solid #d9e3db;
+    border-radius: 7px;
+    padding: 11px 13px;
+    background-color: #fcfdfb;
+    min-height: 43px;
+}
+
+.administracion .form-select {
+    padding-right: 36px;
+}
+
+.administracion .form-control::placeholder {
+    color: #849188;
+}
+
+.administracion .form-control:focus,
+.administracion .form-select:focus {
+    border-color: #39815a;
+    box-shadow: 0 0 0 3px #176b4818;
+    background-color: #fff;
+}
+
+.administracion .form-control-sm {
+    font-size: 11px;
+    min-height: 34px;
+    padding: 7px 11px;
+    background: #f6f8f5;
+}
+
+.administracion fieldset > .row {
+    --bs-gutter-x: 26px;
+    --bs-gutter-y: 23px;
+}
+
+.administracion .admin-formulario-acciones {
+    border-top: 1px solid var(--admin-borde);
+    padding-top: 20px;
+    margin-top: 26px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.administracion .admin-tabla-barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 24px;
+}
+
+.administracion .admin-tabla-barra h2 {
+    font-size: 16px;
+    font-weight: 650;
+    margin: 0 0 6px;
+    color: #234333;
+}
+
+.administracion .admin-tabla-barra p {
+    font-size: 11px;
+    color: var(--admin-muted);
+    margin: 0;
+}
+
+.administracion .admin-buscador {
+    position: relative;
+    width: min(360px, 100%);
+}
+
+.administracion .admin-buscador svg {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    color: #82958a;
+    pointer-events: none;
+}
+
+.administracion .admin-buscador input {
+    padding-left: 40px;
+    font-size: 12px;
+}
+
+.administracion .admin-tabla-scroll {
+    max-height: 650px;
+    border-top: 1px solid var(--admin-borde);
+    scrollbar-width: thin;
+    scrollbar-color: #bdcec1 #f6f8f5;
+    border-radius: 0 0 12px 12px;
+}
+
+.administracion .table {
+    margin: 0;
+    --bs-table-hover-bg: #edf6ef;
+    --bs-table-hover-color: #284b38;
+}
+
+.administracion .table th {
+    padding: 14px 18px;
+    min-width: 145px;
+    font-size: 11px;
+    color: #52695b;
+    background: #f4f7f3;
+    border-bottom: 1px solid var(--admin-borde);
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    vertical-align: middle;
+}
+
+.administracion .table th .btn {
+    font-size: 11px;
+    color: #52695b !important;
+    font-weight: 600 !important;
+    box-shadow: none;
+}
+
+.administracion .table td {
+    min-width: 145px;
+    max-width: 300px;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+    color: #4c6255;
+    padding: 16px 18px;
+    border-color: #edf1ed;
+    line-height: 1.6;
+}
+
+.administracion .table td:first-child {
+    font-weight: 600;
+    color: #293f32;
+}
+
+.administracion .table td:last-child,
+.administracion .table th:last-child {
+    position: sticky;
+    right: 0;
+    background-color: #fff;
+    border-left: 1px solid #edf1ed;
+    min-width: 190px;
+    z-index: 1;
+}
+
+.administracion .table th:last-child {
+    background-color: #f4f7f3;
+    z-index: 3;
+}
+
+.administracion .admin-fila-acciones .btn {
+    padding: 6px 9px;
+    font-size: 10px;
+    border-radius: 6px;
+    gap: 5px;
+}
+
+.administracion .admin-fila-acciones svg {
+    width: 13px;
+    height: 13px;
+}
+
+.administracion .table caption {
+    padding: 14px 23px;
+    font-size: 11px;
+    color: var(--admin-muted);
+    border-top: 1px solid var(--admin-borde);
+}
+
+.administracion .admin-estado {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 3px 8px;
+    white-space: nowrap;
+}
+
+.administracion .admin-estado::before {
+    content: "";
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.administracion .admin-estado.activo {
+    color: #176b43;
+    background: #e6f4e9;
+}
+
+.administracion .admin-estado.neutro {
+    color: #65756b;
+    background: #eff2ed;
+}
+
+.administracion .admin-vacio {
+    text-align: center;
+    padding: 48px 20px;
+    color: #6e8375;
+}
+
+.administracion .admin-vacio h3 {
+    font-size: 16px;
+    color: #334d3c;
+    margin: 16px 0 8px;
+}
+
+.administracion .admin-vacio p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.administracion .alert {
+    font-size: 13px;
+    border-radius: 8px;
+}
+
+.administracion .admin-pie {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #7c8b80;
+    font-size: 10px;
+    margin-top: 27px;
+    padding: 15px 0;
+}
+
+.administracion input[type="date"],
+.administracion input[type="time"] {
+    color-scheme: light;
+}
+
+@media (min-width: 1800px) {
+    .administracion .admin-contenido {
+        padding-left: 55px;
+        padding-right: 55px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .administracion .admin-menu {
+        width: 232px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .administracion .admin-contenido {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .administracion .admin-resumen {
+        gap: 10px;
+    }
+
+    .administracion .admin-resumen > div {
+        padding: 15px 12px;
+        gap: 9px;
+    }
+
+    .administracion .admin-resumen-icono {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+@media (max-width: 767px) {
+    .administracion {
+        display: block;
+    }
+
+    .administracion .admin-menu {
+        width: 100%;
+        height: auto;
+        position: static;
+        padding: 18px 16px 12px;
+    }
+
+    .administracion .admin-marca {
+        padding: 0 0 16px;
+    }
+
+    .administracion .admin-menu-titulo,
+    .administracion .admin-nav-grupo {
+        display: none;
+    }
+
+    .administracion .admin-menu nav {
+        display: flex;
+        overflow-x: auto;
+        padding-bottom: 8px;
+        gap: 6px;
+    }
+
+    .administracion .admin-nav-item {
+        flex-shrink: 0;
+    }
+
+    .administracion .admin-nav-boton {
+        padding: 10px;
+        margin: 0;
+        white-space: nowrap;
+    }
+
+    .administracion .admin-menu-pie {
+        margin-top: 8px;
+        padding-top: 12px;
+    }
+
+    .administracion .admin-contenido {
+        padding: 0 16px 15px;
+    }
+
+    .administracion .admin-barra-superior {
+        min-height: 52px;
+        font-size: 11px;
+        flex-wrap: wrap;
+        padding: 12px 0;
+        gap: 5px;
+    }
+
+    .administracion .admin-actualizacion {
+        font-size: 10px;
+    }
+
+    .administracion .admin-encabezado {
+        padding: 23px 0;
+    }
+
+    .administracion .admin-resumen {
+        grid-template-columns: 1fr;
+    }
+
+    .administracion .admin-resumen > div {
+        flex-wrap: nowrap;
+        padding: 13px 16px;
+    }
+
+    .administracion .admin-resumen small {
+        flex-basis: auto;
+        margin-left: auto;
+        text-align: right;
+        border: 0;
+        padding: 0;
+        max-width: 120px;
+    }
+
+    .administracion .admin-resumen strong {
+        font-size: 23px;
+    }
+
+    .administracion .admin-tabla-barra {
+        padding: 19px 16px;
+    }
+
+    .administracion .admin-buscador {
+        width: 100%;
+    }
+
+    .administracion .admin-formulario {
+        padding: 20px 16px !important;
+    }
+
+    .administracion .table td:last-child,
+    .administracion .table th:last-child {
+        position: static;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .administracion *,
+    .administracion *::before {
+        transition: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   MONTREAL — TEMA VERDE SALVIA SUAVE
+   Solo modifica colores y apariencia visual
+   ========================================== */
+
+.administracion {
+    background: #e5eee5 !important;
+    color: #294538;
+    --admin-tinta: #294538;
+    --admin-muted: #60796a;
+    --admin-borde: #cbdccb;
+    --admin-acento: #236b49;
+}
+
+/* Fondo principal: verde suave en vez de blanco */
+.administracion .admin-contenido {
+    background: #e5eee5;
+}
+
+/* Menú lateral */
+.administracion .admin-menu {
+    background: #173b32;
+    color: #f3f7ed;
+}
+
+.administracion .admin-nav-boton.seleccionado {
+    background: #367454;
+    border-color: #659675;
+    color: #ffffff;
+}
+
+/* Encabezados */
+.administracion h1,
+.administracion .admin-tabla-barra h2,
+.administracion .admin-formulario-titulo h2 {
+    color: #244c37;
+}
+
+/* Tarjetas de resumen */
+.administracion .admin-resumen > div {
+    background: #f0f5e9;
+    border-color: #cadbc8;
+    box-shadow: 0 3px 8px #244c3708;
+}
+
+.administracion .admin-resumen strong {
+    color: #22543a;
+}
+
+.administracion .admin-resumen-icono {
+    background: #d9ead7;
+    border-color: #c5ddc4;
+    color: #286747;
+}
+
+.administracion .admin-resumen small {
+    border-color: #dce8d9;
+    color: #637967;
+}
+
+/* Paneles y tablas */
+.administracion .card {
+    background: #edf4e9;
+    border-color: #cbdccb;
+    box-shadow: 0 3px 9px #244c3708;
+}
+
+/* Encabezado de la tabla */
+.administracion .table th,
+.administracion .table th:last-child {
+    background: #d5e6d2;
+    color: #315640;
+    border-color: #c3d8c1;
+}
+
+/* Celdas: verde crema suave */
+.administracion .table td,
+.administracion .table td:last-child {
+    background: #edf4e9;
+    color: #405c49;
+    border-color: #d4e2d1;
+}
+
+/* Texto principal de cada fila */
+.administracion .table td:first-child {
+    color: #294b36;
+}
+
+/* Hover: resalta la fila al pasar el cursor */
+.administracion .table {
+    --bs-table-hover-bg: #dcebd7;
+    --bs-table-hover-color: #244c37;
+}
+
+/* Barra superior y divisiones */
+.administracion .admin-barra-superior {
+    border-color: #cbdccb;
+}
+
+.administracion .admin-barra-superior strong {
+    color: #315640;
+}
+
+/* Buscadores y campos de formulario */
+.administracion .form-control,
+.administracion .form-select {
+    background-color: #f3f7ed;
+    color: #294538;
+    border-color: #c6d9c5;
+}
+
+.administracion .form-control::placeholder {
+    color: #718676;
+}
+
+.administracion .form-control:focus,
+.administracion .form-select:focus {
+    background-color: #f8faf4;
+    border-color: #45855b;
+    box-shadow: 0 0 0 3px #45855b25;
+}
+
+/* Botones principales */
+.administracion .btn-dark {
+    background: #236b49;
+    border-color: #236b49;
+    color: #ffffff;
+}
+
+.administracion .btn-dark:hover {
+    background: #174f35;
+    border-color: #174f35;
+}
+
+/* Botones secundarios */
+.administracion .btn-outline-dark,
+.administracion .btn-outline-secondary {
+    background: #edf4e9;
+    color: #315640;
+    border-color: #b9cfba;
+}
+
+.administracion .btn-outline-dark:hover,
+.administracion .btn-outline-secondary:hover {
+    background: #d8e9d4;
+    color: #244c37;
+}
+
+/* Líneas divisorias y pie */
+.administracion .admin-pie,
+.administracion .admin-actualizacion {
+    color: #637967;
+}
+
+.administracion .admin-tabla-scroll {
+    border-color: #cbdccb;
+}
+
+/* Formularios */
+.administracion .admin-formulario {
+    border-top-color: #236b49;
+}
+
+.administracion .admin-formulario-acciones {
+    border-color: #cbdccb;
+}
+
+/* Estado activo */
+.administracion .admin-estado.activo {
+    background: #d8ebd8;
+    color: #205b39;
+}
+
+/* Accesibilidad: foco visible */
+.administracion :is(button, a, input, select, textarea):focus-visible {
+    outline-color: #45855b;
+}

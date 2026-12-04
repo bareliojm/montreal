@@ -1,0 +1,123 @@
+﻿.pagina-mision-vision {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.pagina-mision-vision > main {
+    flex: 1;
+    max-width: 1260px;
+}
+
+.mision-navegacion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .65rem 1rem;
+}
+
+html[data-pagina-montreal="mision-vision"] #root .mision-portada {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    padding: clamp(1.25rem, 4vw, 3rem);
+    overflow: hidden;
+    border-radius: 22px;
+    background:
+        radial-gradient(ellipse at 100% 0%, #8c54a2 0%, transparent 52%),
+        linear-gradient(115deg, #231934 10%, #49346e 70%, #583777) !important;
+    box-shadow: 0 16px 36px #291e4226;
+}
+
+#root .mision-portada h1 {
+    max-width: 18ch;
+    margin-block: 0 .55rem;
+    color: white;
+    font-size: clamp(2.25rem, 5vw, 4.25rem) !important;
+    line-height: 1.04 !important;
+}
+
+#root .mision-portada .lead {
+    max-width: 48ch;
+    color: #f0e6fa;
+}
+
+.mision-emblema {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    padding: .85rem;
+    border: 1px solid #ffffff44;
+    border-radius: 24px;
+    background: #ffffff16;
+    box-shadow: 0 0 0 .5rem #ffffff0a, 0 0 0 1.1rem #ffffff08;
+}
+
+.mision-emblema img {
+    display: block;
+    width: clamp(72px, 11vw, 120px);
+    height: auto;
+    border-radius: 14px;
+}
+
+.mision-principios {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+#root .mision-principio {
+    --principio-color: #783e91;
+    padding: clamp(1.1rem, 2.4vw, 1.85rem);
+    border: 1px solid var(--pagina-borde) !important;
+    border-radius: 18px;
+    background: #fff !important;
+    box-shadow: 0 6px 20px #291e420d;
+}
+
+#root .mision-principio:last-child {
+    --principio-color: #086b91;
+}
+
+.mision-principio::before {
+    content: "";
+    width: 2rem;
+    height: .25rem;
+    margin-bottom: .85rem;
+    border-radius: 1rem;
+    background: var(--principio-color);
+}
+
+#root .mision-principio h2 {
+    color: var(--principio-color) !important;
+}
+
+.mision-enlaces {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin-top: 1rem;
+}
+
+.mision-enlaces .btn span {
+    margin-inline-start: .4rem;
+}
+
+@media (max-width: 575.98px) {
+    html[data-pagina-montreal="mision-vision"] #root .mision-portada {
+        align-items: flex-start;
+        flex-direction: column-reverse;
+    }
+
+    .mision-principios {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .mision-enlaces > .btn {
+        flex: 1 1 auto;
+    }
+}

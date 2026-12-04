@@ -1,0 +1,8 @@
+Django>=5.2,<5.3
+django-cors-headers>=4.9,<5
+djangorestframework>=3.17,<4
+gunicorn>=23,<26
+mysqlclient>=2.2.1,<3
+whitenoise>=6.9,<7
+-r requirements-excel.txt
+-r requirements-reportes.txt

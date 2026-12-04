@@ -1,0 +1,76 @@
+.cursos-cuadricula {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: 24px;
+}
+
+.cursos-cuadricula > div {
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+}
+
+/* Todas las portadas llenan el mismo espacio sin márgenes interiores. */
+#root .card.tarjeta-curso {
+    padding: 0;
+    gap: 0;
+    border: 0 !important;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.tarjeta-curso > .tarjeta-curso-imagen {
+    display: block;
+    flex: 0 0 auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    object-position: center;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+}
+
+.tarjeta-curso > .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0;
+}
+
+.tarjeta-curso > .card-body > :is(h3, h4) {
+    min-height: 2.5em;
+    font-size: 1.25rem;
+    line-height: 1.25;
+}
+
+.tarjeta-curso > .card-body > .badge {
+    max-width: 100%;
+    white-space: normal;
+    text-align: left;
+}
+
+.tarjeta-curso > .card-body > .btn {
+    margin-top: auto;
+    width: 100%;
+}
+
+.tarjeta-curso > .card-body > :last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 991.98px) {
+    .cursos-cuadricula {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767.98px) {
+    .cursos-cuadricula {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

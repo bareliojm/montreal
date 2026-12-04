@@ -1,0 +1,130 @@
+/* Paleta compartida del logotipo. Solo presentación: no altera rutas ni datos. */
+:root {
+    --marca-verde: #187343;
+    --marca-profundo: #153f31;
+    --marca-rojo: #bd2430;
+    --marca-azul: #07688b;
+    --marca-amarillo: #f5c542;
+    --marca-violeta: #783e91;
+    --marca-fondo: #edf4ee;
+    --marca-superficie: #fffef9;
+    --marca-borde: #cbded0;
+    --marca-texto: #263e34;
+}
+
+#root > div {
+    background: var(--marca-fondo) !important;
+    color: var(--marca-texto) !important;
+}
+
+#root :is(.pagina-inicio, .pagina-mision-vision, .pagina-alumno, .docente-panel, .administracion) {
+    --montreal-fondo: var(--marca-fondo);
+    --montreal-tarjeta: var(--marca-superficie);
+    --montreal-verde: var(--marca-verde);
+    --montreal-oscuro: var(--marca-profundo);
+    --montreal-rojo: var(--marca-rojo);
+    --montreal-texto: var(--marca-texto);
+    --montreal-borde: var(--marca-borde);
+    --docente-fondo: var(--marca-fondo);
+    --docente-tarjeta: var(--marca-superficie);
+    --docente-rojo: var(--marca-rojo);
+    --admin-acento: var(--marca-verde);
+    --admin-rojo: var(--marca-rojo);
+    --admin-dorado: var(--marca-amarillo);
+    --alumno-verde: var(--marca-verde);
+    --alumno-oscuro: var(--marca-profundo);
+}
+
+#root > div > header,
+#root :is(.docente-header, .catalogo-header, .admin-menu) {
+    background: var(--marca-profundo) !important;
+    color: #fff !important;
+    border-bottom: 3px solid var(--marca-amarillo);
+}
+#root > div > header :is(h1, h2, h3, p, small),
+#root .catalogo-header :is(h1, p, small) { color: #fff !important; }
+
+#root :is(.montreal-pie, .catalogo-footer),
+#root > div > footer {
+    background: var(--marca-profundo) !important;
+    color: #f6faf6 !important;
+    border-top: 3px solid var(--marca-amarillo);
+}
+#root > div > footer :is(p, small, a, h5) { color: #e8f3e9 !important; }
+
+#root :is(.card, .docente-registros, .docente-menu, .docente-resumen, .admin-registros, .admin-formulario) {
+    background: var(--marca-superficie) !important;
+    color: var(--marca-texto) !important;
+    border-color: var(--marca-borde) !important;
+}
+#root :is(.card, .docente-registros, .admin-contenido) :is(h2, h3, h4, h5),
+#root .docente-etiqueta { color: var(--marca-rojo) !important; }
+#root .text-muted { color: #536d60 !important; }
+
+#root :is(.btn-success, .btn-dark, .docente-btn-actualizar, .docente-crud-nuevo),
+#root .docente-crud-formulario button[type="submit"] {
+    background: var(--marca-verde) !important;
+    border-color: var(--marca-verde) !important;
+    color: #fff !important;
+}
+#root :is(.btn-success, .btn-dark, .docente-btn-actualizar):hover {
+    background: var(--marca-profundo) !important;
+}
+#root :is(.btn-outline-dark, .btn-outline-success) {
+    color: var(--marca-azul) !important;
+    border-color: var(--marca-azul) !important;
+    background: transparent !important;
+}
+#root :is(.btn-outline-dark, .btn-outline-success):hover {
+    color: #fff !important;
+    background: var(--marca-azul) !important;
+}
+#root .inicio-login {
+    background: var(--marca-rojo) !important;
+    border-color: var(--marca-rojo) !important;
+    color: #fff !important;
+}
+#root :is(.btn-outline-danger, button.eliminar) { color: #a21f2b !important; border-color: #c95660 !important; }
+#root .btn-outline-danger:hover { background: #a21f2b !important; color: white !important; }
+
+#root :is(.table, .docente-tabla) {
+    --bs-table-bg: var(--marca-superficie);
+    --bs-table-color: var(--marca-texto);
+    --bs-table-border-color: var(--marca-borde);
+}
+#root :is(.table, .docente-tabla) th {
+    background: #e0eff4 !important;
+    color: #14546d !important;
+}
+#root :is(.table, .docente-tabla) th button { color: #14546d !important; }
+#root :is(.form-control, .form-select, .docente-crud-formulario input, .docente-crud-formulario select, .docente-crud-formulario textarea) {
+    background: #fff !important;
+    color: #263e34 !important;
+    border-color: #a5c2b0 !important;
+}
+#root :is(input, textarea)::placeholder { color: #667b70 !important; opacity: 1; }
+#root :is(.form-label, .docente-crud-formulario label) { color: #294d3c !important; }
+#root .input-group-text { background: #e3f0e8 !important; color: #294d3c !important; border-color: #a5c2b0 !important; }
+#root :is(a, button, input, select, textarea):focus-visible { outline: 3px solid #07688b; outline-offset: 3px; }
+#root button:disabled { opacity: .55; cursor: not-allowed; }
+
+#root :is(.admin-nav-boton.seleccionado, .docente-menu-item.activo) {
+    background: #e0efdf !important;
+    color: #174e32 !important;
+    box-shadow: inset 4px 0 var(--marca-amarillo);
+}
+#root :is(.admin-resumen-icono, .docente-seccion-icono, .docente-avatar) { background: #eee4f4; color: var(--marca-violeta); }
+#root .pagina-inicio > section:nth-of-type(2) .col-md-3:nth-child(1) .card { border-top: 4px solid var(--marca-verde) !important; }
+#root .pagina-inicio > section:nth-of-type(2) .col-md-3:nth-child(2) .card { border-top: 4px solid var(--marca-violeta) !important; }
+#root .pagina-inicio > section:nth-of-type(2) .col-md-3:nth-child(3) .card { border-top: 4px solid var(--marca-azul) !important; }
+#root .pagina-inicio > section:nth-of-type(2) .col-md-3:nth-child(4) .card { border-top: 4px solid var(--marca-amarillo) !important; }
+
+/* Las pantallas de acceso conservan el fondo claro y controles legibles. */
+#root .pagina-registro { background: var(--marca-fondo) !important; color: var(--marca-texto) !important; }
+#root .pagina-registro main :is(h1, h2, h3, h4, p, label, strong, li) { color: #294d3c !important; }
+#root .pagina-registro main .card { background: #fffef9 !important; }
+#root .pagina-registro main .registro-cabecera :is(h2, p) { color: #fff !important; }
+#root .pagina-registro .registro-cabecera { background: var(--marca-profundo) !important; border-bottom: 3px solid var(--marca-amarillo); }
+#root .pagina-registro .registro-tarjeta { background: var(--marca-superficie) !important; }
+#root .pagina-mision-vision .mision-portada { background: var(--marca-profundo) !important; color: white !important; }
+#root .pagina-mision-vision .mision-portada :is(h1, h2, p) { color: white !important; }

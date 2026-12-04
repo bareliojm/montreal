@@ -1,0 +1,57 @@
+/* Fuente del sistema: legible y disponible sin descargas externas. */
+:root {
+    --fuente-montreal: "Segoe UI", Arial, Helvetica, sans-serif;
+    --bs-body-font-family: var(--fuente-montreal);
+    --bs-body-font-size: 1rem;
+    --bs-body-line-height: 1.6;
+}
+body,
+#root,
+#root :is(div, section, article, aside, main, header, footer, nav, p, span, a, li, dt, dd, label, input, select, textarea, button, table, caption, small, strong, h1, h2, h3, h4, h5, h6) {
+    font-family: var(--fuente-montreal) !important;
+}
+#root > div {
+    font-size: 1rem !important;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+}
+#root :is(h1, h2, h3, h4, h5, h6) {
+    line-height: 1.25 !important;
+    font-weight: 700 !important;
+    letter-spacing: normal !important;
+    overflow-wrap: anywhere;
+}
+#root h1 { font-size: clamp(1.75rem, 3.2vw, 2.75rem) !important; }
+#root h2 { font-size: clamp(1.4rem, 2.4vw, 2rem) !important; }
+#root h3 { font-size: clamp(1.2rem, 1.8vw, 1.5rem) !important; }
+#root h4 { font-size: 1.125rem !important; }
+#root :is(h5, h6) { font-size: 1rem !important; }
+#root .pagina-inicio > section:first-of-type h1 { font-size: clamp(2rem, 4vw, 3.3rem) !important; }
+#root > div > header :is(h1, h2, h3) { font-size: clamp(1.2rem, 2.3vw, 1.65rem) !important; }
+#root :is(p, li, dd) { line-height: 1.65 !important; }
+#root p { font-size: 1rem; }
+#root :is(.lead) { font-size: 1.125rem !important; }
+#root :is(label, dt, .form-label) { font-size: 1rem !important; font-weight: 600; line-height: 1.5; }
+#root :is(input, select, textarea, .form-control, .form-select) {
+    font-size: 1rem !important;
+    line-height: 1.5 !important;
+    letter-spacing: normal;
+}
+#root :is(button, .btn) { font-size: .9375rem !important; line-height: 1.45 !important; letter-spacing: normal !important; }
+#root :is(table, .docente-tabla) { font-size: .9375rem !important; line-height: 1.5; }
+#root :is(th, td) { line-height: 1.5 !important; font-variant-numeric: tabular-nums; }
+#root th { font-weight: 600 !important; }
+#root :is(small, caption, .small, .admin-tabla-barra p, .docente-tabla-info, .docente-menu-ayuda, .montreal-pie-legal) {
+    font-size: .875rem !important;
+    line-height: 1.5 !important;
+}
+#root :is(.docente-etiqueta, .admin-sobretitulo, .admin-menu-titulo, .admin-nav-grupo) {
+    font-size: .8125rem !important;
+    letter-spacing: .04em !important;
+    line-height: 1.5;
+}
+#root .docente-menu h2 { font-size: .875rem !important; }
+#root .admin-formulario :is(h2, h3),
+#root .admin-tabla-barra h2 { font-size: 1.25rem !important; }
+#root :is(.admin-nav-boton, .docente-menu-item) { white-space: normal; }
+#root :is(.admin-nav-cantidad, .docente-menu-cantidad) { font-size: .8125rem !important; }

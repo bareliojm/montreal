@@ -1,0 +1,105 @@
+.pagina-alumno {
+    --alumno-verde: #236b49;
+    --alumno-oscuro: #173b32;
+    --alumno-borde: #cbdccb;
+    min-height: 100vh;
+    background: #e5eee5;
+    color: #294538;
+}
+
+.pagina-alumno > header.bg-dark {
+    background-color: var(--alumno-oscuro) !important;
+    border-bottom: 3px solid var(--alumno-verde);
+    box-shadow: 0 3px 15px #173b3220;
+}
+
+.pagina-alumno .card {
+    background: #f0f5e9;
+    color: #294538;
+    border-color: var(--alumno-borde);
+    border-radius: 18px;
+    box-shadow: 0 5px 18px #173b3212;
+}
+
+.pagina-alumno main :is(h3, h4, h5) {
+    color: #d9273e;
+}
+
+.pagina-alumno main h2,
+.pagina-alumno dt {
+    color: var(--alumno-oscuro);
+}
+
+.pagina-alumno .text-muted {
+    color: #526e5b !important;
+}
+
+.pagina-alumno .text-dark {
+    color: #294538 !important;
+}
+
+.pagina-alumno .text-success {
+    color: var(--alumno-verde) !important;
+}
+
+.pagina-alumno :is(.btn-dark, .btn-success) {
+    --bs-btn-bg: #236b49;
+    --bs-btn-border-color: #236b49;
+    --bs-btn-hover-bg: #173b32;
+    --bs-btn-hover-border-color: #173b32;
+    --bs-btn-active-bg: #173b32;
+    --bs-btn-active-border-color: #173b32;
+    --bs-btn-disabled-bg: #236b49;
+    --bs-btn-disabled-border-color: #236b49;
+}
+
+.pagina-alumno :is(.btn-outline-dark, .btn-outline-success) {
+    --bs-btn-color: #236b49;
+    --bs-btn-border-color: #236b49;
+    --bs-btn-hover-bg: #236b49;
+    --bs-btn-hover-border-color: #236b49;
+    --bs-btn-active-bg: #173b32;
+    --bs-btn-active-border-color: #173b32;
+}
+
+.pagina-alumno .btn-light {
+    --bs-btn-bg: #f8faf4;
+    --bs-btn-color: #173b32;
+    --bs-btn-hover-bg: #d9ead7;
+}
+
+.pagina-alumno .table {
+    --bs-table-bg: #f0f5e9;
+    --bs-table-color: #294538;
+    --bs-table-border-color: #cbdccb;
+}
+
+.pagina-alumno .table th {
+    background: #dce9d9;
+    color: #244c37;
+}
+
+.pagina-alumno .table caption {
+    color: #526e5b;
+}
+
+.pagina-alumno .border-top {
+    border-color: var(--alumno-borde) !important;
+}
+
+.pagina-alumno .alert-info {
+    background: #dce9d9;
+    border-color: var(--alumno-borde);
+    color: #294538;
+}
+
+.pagina-alumno a:focus-visible,
+.pagina-alumno button:focus-visible {
+    outline: 3px solid #739d88;
+    outline-offset: 4px;
+}
+
+.pagina-alumno .card:has(> a:hover) {
+    border-color: #739d88;
+    box-shadow: 0 6px 20px #173b3220;
+}

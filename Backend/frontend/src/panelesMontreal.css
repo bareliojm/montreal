@@ -1,0 +1,235 @@
+/* Distribuci?n de las p?ginas interiores. */
+html[data-pagina-montreal]:not([data-pagina-montreal="inicio"]) #root > div > header {
+    background: linear-gradient(110deg, #151e34, var(--pagina-oscuro) 78%, var(--pagina-principal)) !important;
+    padding-block: .8rem !important;
+}
+
+html[data-pagina-montreal]:not([data-pagina-montreal="inicio"]) #root {
+    --marca-superficie: #fff;
+}
+
+html[data-pagina-montreal]:not([data-pagina-montreal="inicio"]) #root :is(.btn-dark, .btn-success, .btn-outline-dark, .btn-outline-success) {
+    border-radius: .6rem !important;
+    font-weight: 650;
+}
+
+#root :is(.docente-registros, .admin-registros, .alumno-registros, .detalle-curso-ficha) {
+    box-shadow: 0 8px 26px #19253c12 !important;
+}
+
+#root :is(.docente-registros, .admin-registros, .alumno-registros, .detalle-curso-ficha) caption {
+    color: #536070;
+}
+
+.montreal-contenido {
+    --bs-gutter-x: clamp(1.5rem, 4vw, 3.5rem);
+    max-width: 1540px;
+    padding-block: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+#root .conocer-portada {
+    background: linear-gradient(110deg, var(--pagina-suave), var(--marca-superficie)) !important;
+    border-bottom: 4px solid var(--marca-amarillo) !important;
+}
+
+#root :is(.pagina-mision-vision main, .pagina-conocer-montreal main) p {
+    line-height: 1.55 !important;
+}
+
+#root .conocer-area {
+    border-block-start: 3px solid var(--pagina-principal) !important;
+}
+
+#root .conocer-area:hover {
+    transform: none;
+}
+
+.catalogo-horizontal {
+    grid-auto-rows: auto;
+    gap: 1rem;
+}
+
+#root .catalogo-horizontal .tarjeta-curso {
+    border: 1px solid var(--pagina-borde) !important;
+}
+
+.catalogo-horizontal .tarjeta-curso > .card-body {
+    min-width: 0;
+    padding: 1rem !important;
+}
+
+.catalogo-horizontal .tarjeta-curso > .card-body > h3 {
+    min-height: 0;
+    overflow-wrap: anywhere;
+}
+
+.catalogo-horizontal .tarjeta-curso > .card-body > .badge {
+    background: var(--pagina-suave) !important;
+    color: var(--pagina-titulo) !important;
+}
+
+.catalogo-horizontal .tarjeta-curso > .card-body > .btn {
+    width: auto;
+}
+
+.detalle-curso-ficha:not(.con-oferta) {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.detalle-curso-ficha {
+    gap: 1rem 1.5rem;
+}
+
+.detalle-curso-portada {
+    max-height: 180px;
+    margin-bottom: 0 !important;
+    background: var(--pagina-suave);
+}
+
+.detalle-curso-texto {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.alumno-detalles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 1rem;
+}
+
+.alumno-detalles > :not(.alumno-registros) {
+    grid-column: 1 / -1;
+    margin-bottom: 0 !important;
+}
+
+.alumno-ficha {
+    display: grid;
+    gap: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.alumno-ficha > img {
+    max-height: 165px;
+    margin-bottom: 0 !important;
+    background: var(--pagina-suave);
+}
+
+.cuenta-contenido {
+    max-width: 1000px;
+}
+
+.cuenta-ficha {
+    display: grid;
+    align-items: start;
+    gap: 1rem;
+}
+
+.cuenta-intro {
+    align-self: stretch;
+    padding: clamp(1rem, 3vw, 2rem);
+    border-radius: 12px;
+    background: var(--pagina-suave);
+}
+
+.cuenta-intro h1 {
+    color: var(--pagina-titulo);
+}
+
+.cuenta-intro p:last-child {
+    margin-bottom: 0;
+}
+
+.docente-panel .docente-contenido {
+    width: min(1540px, 94%);
+    padding-block: 1.25rem;
+}
+
+.docente-panel .docente-bienvenida {
+    padding: 1rem 1.25rem;
+}
+
+.docente-panel .docente-bienvenida h1 {
+    margin-block: .25rem;
+}
+
+.docente-panel .docente-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    font-size: 1.65rem;
+}
+
+.docente-panel .docente-resumen {
+    margin-block: 1rem;
+    padding: .75rem 1rem;
+}
+
+.docente-panel .docente-layout {
+    gap: 1rem;
+}
+
+.administracion .admin-barra-superior {
+    min-height: 52px;
+}
+
+.administracion .admin-encabezado {
+    padding-block: 1rem;
+    gap: .75rem;
+}
+
+.administracion .admin-resumen {
+    gap: .75rem;
+    margin-bottom: 1rem;
+}
+
+.administracion .admin-resumen > div {
+    padding: .75rem 1rem;
+    border-top: 3px solid var(--pagina-principal);
+}
+
+@media (min-width: 768px) {
+    .alumno-ficha,
+    .detalle-curso-ficha:not(.con-oferta) .detalle-curso-resumen {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+        align-items: start;
+        gap: 1rem;
+    }
+
+    .cuenta-ficha {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        gap: 1.5rem;
+    }
+
+    .cuenta-ficha > :last-child {
+        grid-column: 2;
+    }
+
+    .cuenta-intro {
+        grid-row: span 2;
+    }
+}
+
+@media (min-width: 992px) {
+    .catalogo-horizontal {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #root .catalogo-horizontal .tarjeta-curso {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    }
+
+    .catalogo-horizontal .tarjeta-curso > img {
+        height: 100%;
+        min-height: 0;
+        aspect-ratio: auto;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .alumno-detalles {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

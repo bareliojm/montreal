@@ -1,0 +1,20 @@
+venv/
+.venv*/
+**/node_modules/
+**/build/
+**/__pycache__/
+**/archivos_privados/
+**/respaldos/
+**/staticfiles/
+**/.env
+**/.env.local
+**/.env.production
+**/*.log
+**/*.sqlite3
+reportes/pruebas-navegador/
+
+# Archivos locales y respaldos
+*.sql
+/reportes/
+
+Backend/bibliotecaapp/bibliotecaapp/models_respaldo.py

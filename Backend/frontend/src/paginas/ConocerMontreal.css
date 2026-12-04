@@ -1,0 +1,138 @@
+.pagina-conocer-montreal {
+    --montreal-fondo: #e5eee5;
+    --montreal-tarjeta: #f0f5e9;
+    --montreal-crema: #f8faf4;
+    --montreal-verde: #236b49;
+    --montreal-oscuro: #173b32;
+    --montreal-borde: #cbdccb;
+    --montreal-texto: #294538;
+    --montreal-secundario: #60796a;
+    --montreal-rojo: #d9273e;
+
+    min-height: 100vh;
+    background: var(--montreal-fondo);
+    color: var(--montreal-texto);
+}
+
+.pagina-conocer-montreal > header {
+    background: var(--montreal-oscuro) !important;
+    border-bottom: 3px solid var(--montreal-verde);
+    box-shadow: 0 3px 15px rgba(23, 59, 50, 0.18);
+}
+
+.pagina-conocer-montreal .conocer-marca {
+    color: var(--montreal-crema) !important;
+}
+
+.pagina-conocer-montreal .conocer-volver {
+    color: var(--montreal-crema);
+    border-color: #a9cbb3;
+}
+
+.pagina-conocer-montreal .conocer-volver:hover {
+    color: #ffffff;
+    background: var(--montreal-verde);
+    border-color: #70a482;
+}
+
+.pagina-conocer-montreal .card {
+    background: var(--montreal-tarjeta);
+    color: var(--montreal-texto);
+    border: 1px solid var(--montreal-borde) !important;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(23, 59, 50, 0.07) !important;
+}
+
+.pagina-conocer-montreal .conocer-portada {
+    background: var(--marca-superficie, #fffef9);
+    color: #202020;
+    border-color: var(--montreal-verde) !important;
+}
+
+.pagina-conocer-montreal .conocer-portada img {
+    background: #ffffff;
+    padding: 8px;
+    border: 2px solid #d9ead7;
+}
+
+.pagina-conocer-montreal .conocer-etiqueta {
+    color: #202020;
+    letter-spacing: 0.08em;
+}
+
+.pagina-conocer-montreal h1,
+.pagina-conocer-montreal h2,
+.pagina-conocer-montreal .conocer-area h3 {
+    color: var(--montreal-oscuro);
+}
+
+.pagina-conocer-montreal .conocer-portada h1 {
+    color: #171717;
+}
+
+.pagina-conocer-montreal .conocer-portada p {
+    color: #202020;
+}
+
+.pagina-conocer-montreal .conocer-portada .lead {
+    color: #202020;
+    font-weight: 500;
+}
+
+.pagina-conocer-montreal main > section[aria-labelledby="formacion-montreal"] > h2,
+.pagina-conocer-montreal .conocer-area h3,
+.pagina-conocer-montreal .conocer-contacto h2 {
+    color: var(--montreal-rojo);
+}
+
+.pagina-conocer-montreal p {
+    line-height: 1.75;
+}
+
+.pagina-conocer-montreal .text-muted {
+    color: var(--montreal-secundario) !important;
+}
+
+.pagina-conocer-montreal .conocer-area {
+    transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.pagina-conocer-montreal .conocer-area:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(23, 59, 50, 0.12) !important;
+}
+
+.pagina-conocer-montreal .conocer-correo {
+    color: #ffffff;
+    background: var(--montreal-verde);
+    border-color: var(--montreal-verde);
+}
+
+.pagina-conocer-montreal .conocer-correo:hover,
+.pagina-conocer-montreal .conocer-correo:active {
+    color: #ffffff;
+    background: var(--montreal-oscuro);
+    border-color: var(--montreal-oscuro);
+}
+
+.pagina-conocer-montreal .conocer-whatsapp {
+    color: #ffffff;
+    background: var(--montreal-verde);
+    border-color: var(--montreal-verde);
+}
+
+.pagina-conocer-montreal .conocer-whatsapp:hover {
+    background: var(--montreal-oscuro);
+    border-color: var(--montreal-oscuro);
+}
+
+.pagina-conocer-montreal a:focus-visible {
+    outline: 3px solid #70a482;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pagina-conocer-montreal .conocer-area {
+        transition: none;
+    }
+}
