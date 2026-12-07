@@ -11,7 +11,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 WORKDIR /app
 COPY requirements-production.txt requirements-excel.txt requirements-reportes.txt ./
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends gcc pkg-config default-libmysqlclient-dev \
+    && apt-get install -y --no-install-recommends gcc pkg-config libmariadb-dev libmariadb-dev-compat \
     && pip install --no-cache-dir -r requirements-production.txt \
     && rm -rf /var/lib/apt/lists/*
 COPY manage.py ./
